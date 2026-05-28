@@ -1,0 +1,52 @@
+{
+  "name": "@nejs/styler",
+  "version": "0.1.0",
+  "description": "An AST-safe JavaScript styler that applies a small, opinionated, configurable rule set — built for people who don't want one-true-brace.",
+  "keywords": [
+    "esm",
+    "formatter",
+    "linter",
+    "javascript",
+    "code-style",
+    "ast"
+  ],
+  "license": "MIT",
+  "author": "Brielle Harrison <nyteshade@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nyteshade/nejs-styler.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nyteshade/nejs-styler/issues"
+  },
+  "homepage": "https://github.com/nyteshade/nejs-styler#readme",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./rules/*": "./src/rules/*.mjs"
+  },
+  "bin": {
+    "nejs-styler": "./bin/nejs-styler.mjs"
+  },
+  "files": [
+    "src",
+    "bin",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "format": "node ./bin/nejs-styler.mjs format src tests bin",
+    "check": "node ./bin/nejs-styler.mjs check src tests bin"
+  },
+  "dependencies": {
+    "acorn": "^8.12.1",
+    "magic-string": "^0.30.11"
+  },
+  "devDependencies": {
+    "vitest": "^4.1.6"
+  }
+}
